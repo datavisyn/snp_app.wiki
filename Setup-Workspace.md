@@ -34,7 +34,7 @@
  1. Open a web browser and download: https://drive.google.com/open?id=0B7lah7E3BqlATUlVVXZEdjE4NFE (wget doesn't work)
  1. Copy data into `snp_workspace/snp_app/data`
 
-    ```
+  ```
   mkdir snp_app/data
   ```
 
